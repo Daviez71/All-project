@@ -1,0 +1,38 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+
+ table {
+   /* background-color: greenyellow;*/
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+    text-transform: capitalize;
+    border-collapse: collapse;
+ }
+
+ table thead th {
+    background: red;
+    padding: 0.5rem;
+    color: white;
+
+ }
+ 
+ table thead td {
+   /* background-color: brown;*/
+   /* color: white;*/
+    padding:.5rem;
+ }
+
+ table tbody tr:nth-child(even){
+    background-color: purple;
+    color: white;
+ }
+
+ 
+ table tbody tr:nth-child(odd){
+    background-color: yellow;
+   /* color: black;*/
+ }

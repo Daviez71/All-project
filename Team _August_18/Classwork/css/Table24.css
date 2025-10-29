@@ -1,0 +1,20 @@
+
+table {
+    background-color: aqua;
+    width: 100%;
+    margin-top: 4rem;
+    text-align: center;
+
+}
+
+table tbody th {
+                background-color: bisque;
+                color: blue;
+                padding: 1rem;
+}
+
+table tbody td {
+                border: solid red;
+                padding: 1rem;
+
+}

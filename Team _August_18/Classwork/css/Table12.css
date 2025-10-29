@@ -1,0 +1,17 @@
+table {
+    background-color: blueviolet;
+    width: 100%;
+    margin-top: 5rem;
+    text-align: center;
+}
+
+table thead th {
+    background-color: black;
+    color: white;
+    padding: 1rem;
+}
+
+table tbody td {
+    border: 3px solid brown;
+    padding: 1rem;
+}

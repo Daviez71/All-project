@@ -1,0 +1,79 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    text-align: center ;
+    font-size: 2rem;
+    background-color: white;
+    
+}
+
+.cform1 {
+    background-color: black;
+    padding: 1.5rem;
+}
+
+.cform1 form {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 15px;
+
+}
+
+.cform1 form div {
+    margin-bottom: 0.9rem;
+}
+
+.cform1 form label {
+    display: block;
+}
+
+.cform1 form input[type="date"] {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 15px;
+    border: none;
+}
+
+.cform1 form input[type="text"] {
+    width: 100%;
+    border: none;
+    padding: 0.5rem;
+    background-color: black;
+
+}
+
+.cform1 form input[type="number"] {
+    width: 15%;
+    border: none;
+    padding: 0.5rem;
+}
+
+.cform1 form textarea {
+    width: 20%;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 20px;
+}
+
+.cform1 form button {
+    background-color: blue;
+    width: 150px;
+    padding: 1rem;
+    border: none;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+
+.cform1 form button:hover {
+    background-color: black;
+    transition: ease 0.5s;
+    transform: translateX(20px);
+}

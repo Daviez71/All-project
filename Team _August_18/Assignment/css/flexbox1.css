@@ -1,0 +1,44 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.parent .child {
+    background-color: aqua;
+    color: azure;
+    padding: 1rem;
+    flex-basis: 9%;
+   /* margin-bottom: 1rem; */
+    flex-grow: 1;
+    flex-shrink: 1;
+
+}
+
+/* large */
+@media(max-width: 1200px) {
+    .parent {
+        background-color: red;
+    }
+
+}
+
+/* medium */
+@media(max-width: 992px) {
+    .parent {
+        background-color: yellow;  
+    }
+    .parent .child {
+        flex-basis: 32%;
+    }
+}
+

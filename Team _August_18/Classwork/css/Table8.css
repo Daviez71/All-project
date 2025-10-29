@@ -1,0 +1,18 @@
+
+table {
+    background-color: chocolate;
+    width: 67%;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+table thead th {
+    background-color: brown;
+    color: white;
+    padding: 1rem;
+}
+
+table tbody td {
+    border: 2px solid red;
+    padding: 1rem;
+}

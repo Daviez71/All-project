@@ -1,0 +1,337 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --gradient-color--: linear-gradient(to right, orange, green); 
+    --display-flex--: flex;
+}
+
+.mantle {
+    position: fixed;
+    background-color: white;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+.header {
+    display: var(--display-flex--);
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    /* background-color: red; */
+    height: 4rem;
+    box-shadow: 0px 1px 11px -10px;
+}
+.header a {
+    text-decoration: none;
+}
+.header .navbar ul li {
+    list-style-type: none;
+}
+.header .navbar ul {
+    display: var(--display-flex--);
+    align-items: center;
+    gap: 20px;
+}
+.header .logo a{
+    font-size: 1.3rem;
+    text-transform: capitalize;
+    font-weight: 700;
+    color: black;
+}
+.header .logo a:hover{
+    color: blue;
+}
+.header .navbar ul li a {
+ color: black;
+}
+.header .navbar ul .feedback{
+    background: blue;
+    /* padding: 0rem 0rem 0rem 1rem; */
+    /* padding: 0rem 0rem 0rem; */
+    padding: .5rem 1rem;
+    border-radius: 20px;
+    
+}
+.header .navbar ul .feedback a{
+    color: white;
+}
+
+/* banner style  */
+.banner{
+    background: #f8f9fa;
+    height: 100vh;
+    display: var(--display-flex--);
+    justify-content: center;
+}
+.banner-container {
+    display: var(--display-flex--);
+     justify-content: space-around;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+}
+.banner-container .banner-text{
+    width: 42%;
+}
+.banner-container .banner-text h1{
+    font-size: 5.8rem;
+}
+.banner-container .banner-text h5{
+    font-size: 1.2rem;
+    color: grey;
+    margin-top: 2rem;
+}
+.banner-container .banner-btn{
+    display: var(--display-flex--);
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2.5rem;
+}
+.banner-container .banner-btn img{
+    width: 160px;
+}
+
+
+.banner-container .banner-video .banner-circle{
+    width: 350px;
+    height: 350px;
+    border-radius: 100%;
+    /* background-color: red; */
+    background: var(--gradient-color--);
+}
+.banner-container .banner-video{
+    position: relative;
+}
+.banner-container .banner-video  video{
+    width: 200px;
+    border: 10px solid black;
+     border-radius: 10px;
+    position: absolute;
+    top: -10%;
+    left: 20%;
+}
+/* solution */
+.solution-container{
+    display: var(--display-flex--);
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    color: white;
+    font-size: 2.2rem;
+    text-align: center;
+    background: var(--gradient-color--);
+}
+.solution-container .solution-child{
+    width: 40%;
+}
+.solution-container img{
+    width: 100px;
+    margin-top: 3rem;
+}
+
+/* mokcup-container */
+.service-container {
+    display: var(--display-flex--);
+    flex-wrap: wrap;
+    height: 100vh;
+    /* background: red; */
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.service-container .child1 .circle{
+    flex-basis: 45%;
+    background: var(--gradient-color--);
+    display: block;
+    width: 270px;
+    height: 270px;
+    border-radius: 100%;
+}
+.service-container .child1 video {
+    width: 200px;
+    height: 410px;
+    position: absolute;
+    bottom: 14%;
+    left: 18%;
+    border: 10px solid black;
+    border-radius: 20px;
+}
+.service-container .child2{
+    flex-basis: 45%;
+    display: var(--display-flex--);
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
+    text-align: center;
+    line-height: 24px;
+}
+
+ .service-container .child2 div{
+    flex-basis: 44%;
+    margin-bottom: .7rem;
+    
+ }
+.service-container .child2 div i {
+    font-size: 4.4rem;
+    padding-bottom: 2rem;
+    background: var(--gradient-color--);
+    color: transparent;
+      background-clip: text;
+}
+/* design styles */
+.design-container {
+    display: var(--display-flex--);
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f8f9fa;
+    /* height: 80vh; */
+    padding: 5rem 0rem;
+}
+
+.design-container .child1{
+    flex-basis: 35%;
+}
+.design-container .child1 h2{
+    font-size: 4rem;
+}
+.design-container .child1 p{
+    font-size: 1.5rem;
+    padding-top: 2rem;
+}
+.design-container .child2 .circle{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    background: var(--gradient-color--);
+}
+
+.building-container {
+    display: var(--display-flex--) ;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #7f7f7f;
+    height: 80vh;
+}
+.building-container .child1 h1{
+    font-size: 5rem;
+    color: white;
+}
+.building-container .child1 button{
+    padding: 1.3rem 2.5rem;
+    border-radius: 50px;
+    border: 1px solid white;
+    color: white;
+    transition: ease .5s;
+    font-size: 1rem;
+    margin-top: 2rem;
+     background: transparent;
+}
+.building-container .child1 button:hover{
+    transition: ease .5s;
+    background-color: white;
+    color: black;
+}
+/* app container */
+.app-container{
+    display: var(--display-flex--);
+    justify-content: center;
+    align-items: center;
+    height: 45vh;
+    text-align: center;
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 600;
+    background: var(--gradient-color--);
+}
+.app-container .child .img-container{
+    display: var(--display-flex--);
+    justify-content: center;
+    align-items: center;
+      gap: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+.app-container .child .img-container img{
+    width: 180px;
+}
+.footer {
+    display: var(--display-flex--);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #000000;
+    color: #6f807c;
+    padding: 4rem;
+}
+.footer ul {
+    margin-top: 1rem;
+}
+
+.footer ul li {
+    list-style: none;
+    display: inline-block;
+    padding-left: 1rem;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: #6f807c;
+    }
+.footer ul li a:hover{
+    border-bottom: 1px solid #6f807c;
+}
+
+@media(max-width: 1200px){
+  .
+
+
+}
+@media(max-width: 992px){
+    
+}
+@media(max-width: 757px){
+    .service-container {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .design-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .design-container .child1{
+        flex-basis: 40%;
+    }
+}
+@media(max-width:575px){
+    .header{
+        background-color: red;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/src/output.css">
+    <title>Document</title>
+</head>
+<body>
+    <!--header-->
+    <div class="header flex justify-between items-center shadow">
+        <div class="header-text flex justify-between">
+            <h4 class="p-2 text-[#486874] ml-[25px] hover:text-[#cda274]">EKO GARDENS</h4>
+            <h4 class="p-2 text-[#486874]  ml-[25px] hover:text-[#cda274]">EKO HOTEL</h4>
+            <h4 class="p-2 text-[#486874]  ml-[25px] hover:text-[#cda274]">EKO SUITES</h4>
+            <h4 class="p-2 text-[#486874]  ml-[25px] hover:text-[#cda274]">EKO SIGNATURE</h4>
+            <h4 class="p-2 text-[#486874] ml-[25px] hover:text-[#cda274]">SPECIAL OFFERS</h4>
+        </div>
+        <div class="header-icons flex justify-around items-center ">
+            <h4 class="p-[3px] mr-[20px] mb-2 bg-[#cda274] mt-2 text-white font-medium">THE COMPANY</h4>
+            <i class="fa-brands fa-twitter p-2 mr-[15px] hover:text-[#cda274]"></i>
+            <i class="fa-brands fa-facebook p-2 mr-[15px] hover:text-[#cda274]"></i>
+            <i class="fa-brands fa-instagram p-2 mr-[15px] hover:text-[#cda274]"></i>
+            <i class="fa-brands fa-pinterest p-2 mr-[35px] hover:text-[#cda274]"></i>
+        </div>
+    </div>
+    <div class="header2 flex justify-between shadow">
+        <div class="header-text flex justify-between pl-[50px] mt-[25px] gap-5">
+            <h4 class="mt-6 text-[#486874] hover:text-[#cda247]">HOME</h4>
+            <h4 class="mt-6 text-[#486874] hover:text-[#cda247]">DINING</h4>
+            <h4 class="mt-6 text-[#486874] hover:text-[#cda247]">MEETINGS & BANQUETING</h4>
+            <img src="/public/img/Eko hotel.jpg" alt="" class="w-[250px] ml-[45px]">
+            <h4 class="mr-[50px] pl-2.5 mt-6 text-[#486874] hover:text-[#cda247]">RECREATIONAL SERVICES</h4>
+            <h4 class="mr-[70px] mt-6 text-[#486874] hover:text-[#cda247]">EVENTS</h4>
+            <h4 class="mr-[70px] mt-6 text-[#486874] hover:text-[#cda247]">GALLERY</h4>
+        </div>
+    </div>
+    <!--header done-->
+    <!--banner section-->
+    <div class="banner-img">
+        <img src="/public/img/eko-slide3.jpg" alt="" class="w-[105%] h-[450px] brightness-50">
+    </div>
+    <!--banner section done-->
+
+
+    <!--Availability section-->
+    <!--Arrival section-->
+    <div class="bg-[#043040] text-white flex justify-center items-center w-[100%] h-[150%] space-x-40 gap-4">
+        <div class="arrival flex flex-col mt-10">
+            <label for="Arrival" class="text-[#b3936d] uppercase mb-1 tracking-widest">Arrival Date</label>
+            <input  id="arrival" type="date" class="rounded-lg text-white  focus:outline-none focus:ring-2 focus:ring-[#b58900]">
+        </div>
+    <!--Arrival section done-->
+    <!--Departure section-->
+    <div class="departure flex flex-col mt-10">
+        <label for="departure" class="text-[#b3936d] uppercase mb-1 tracking-widest">Departure Date</label>
+        <input type="date" id="departure" class="rounded-lg text-white  focus:outline-none focus:ring-2 focus:ring-[#b58900]">
+    </div>
+    <!--Departure section done-->
+    <!--Adult section-->
+    <div class="flex flex-col mt-10">
+        <label for="adults" class="text-[#b3936d] uppercase mb-1 tracking-widest">Adults</label>
+        <select id="adults" class="rounded-lg text-white  focus:outline-none focus:ring-2 focus:ring-[#b58900]">
+            <option class="text-black">1 Adult</option>
+            <option class="text-black">2 Adult</option>
+            <option class="text-black">3 Adult</option>
+        </select>
+    </div>
+    <!--Adult section done-->
+    <!--Children section-->
+    <div class="flex flex-col mt-10">
+        <label for="children" class="text-[#b3936d] uppercase mb-1 tracking-widest">Children</label>
+        <select id="children" class="rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-[#b58900]">
+            <option  class="text-black">0 Child</option>
+            <option  class="text-black">1 Child</option>
+            <option  class="text-black">2 Child</option>
+            <option  class="text-black">3 Child</option>
+        </select>
+    </div>
+    </div>
+    <div class="bg-[#043040] flex justify-center items-center h-40">
+        <button class="bg-[#cda247] p-[10px] uppercase text-white mt-[55px] font-medium hover:text-[#043040] tracking-wider">check availability</button>
+    </div>
+    <!--Children section done-->
+    <!--Availability section done-->
+
+    <!--package section-->
+    <div class="text-center py-14 bg-[#cda247]">
+        <h2 class="text-4xl font-extrabold text-[#043040]">
+            OUR <span class="text-white">PACKAGES</span></h2>
+   
+  
+  <!-- Decorative Lines -->
+     <div class="flex flex-col items-center mt-3 space-y-1">
+    <div class="w-16 h-[2px] bg-white"></div>
+    <div class="w-[200px] h-[2px] bg-white"></div>
+    <div class="w-16 h-[2px] bg-white"></div>
+  </div>
+    <!--parks and hotel section-->
+    <div class=" max-w-7xl mt-10 p-10 mx-auto rounded-md shadow-lg ">
+        <div class="grid grid-cols-2 gap-8 bg-[#f3e9df] p-4 rounded-lg">
+          <!--card 1-->
+          <div class=" rounded-md ">
+            <img src="/public/img/park-offer.webp" alt="" class="w-full h-72 object-cover">
+            <div class="">
+                <h3>Hakuna Matata Theme Park Pass</h3>
+                <p>Hakuna Matata Theme Park, located in Eko Atlantic City, Lagos, is West Africa's largest inflatable theme park, offering a diverse range of attractions suitable for all ages. Note that the theme park is closed on Mondays and Tuesdays.</p>
+            </div>
+            <div class="">
+                <a href="#">Book Weekday</a>
+                <a href="#">Book Weekend</a>
+            </div>
+          </div>
+          <!--card 2-->
+          <div class="">
+            <img src="/public/img/ga-hotel-11.jpg" alt="" class="w-full h-72 object-cover">
+            <div class="">
+                <h3></h3>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!--parks and hotel section done-->
+    <!--package section done-->
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

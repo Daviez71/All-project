@@ -1,0 +1,131 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+
+ .header {
+   background-color: wheat;
+   padding: 5rem;
+   justify-content: space-between;
+   align-items: center;
+ }
+
+ .header .logo {
+    font-size: 2rem;
+ }
+
+ .header .navbar ul li {
+    list-style-type: none;
+    display: inline;
+    padding-left: 1rem;
+ }
+
+ .header .navbar ul li a {
+    text-decoration: none;
+    color: black;
+ }
+
+ .banner {
+    height: 70vh;
+ }
+
+ .banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ }
+
+ .banner .banner-text {
+    position: absolute;
+    top: 40%;
+    left: 15%;
+    color: white;
+   /* background-color: red;*/
+ }
+
+  
+ .cform form h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    background-color: blueviolet;
+ }
+
+ .cform17 {
+    background-color: coral;
+    padding: 1.5rem;
+ }
+
+ .cform17 form {
+    background-color: black;
+    padding: 1rem;
+    border-radius: 15px;
+ }
+
+ .cform17 form div {
+    margin-bottom: 0.9rem;
+ }
+
+ .cform17 form label {
+    display: block;
+    background-color: aqua;
+ }
+
+.cform17 form input[type="text"] {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.cform17 form input[type="date"] {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 15px;
+
+}
+
+.cform17 form input[type="number"] {
+    width: 15%;
+    border: none;
+    padding: 0.5rem;
+}
+
+.cform17 form textarea {
+    width: 20%;
+    border: none;
+    padding: 1rem;
+    border-radius: 20px;
+}
+
+
+.cform17 form button {
+    background-color: black;
+    width: 150px;
+    padding: 1rem;
+    border: none;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+
+.cform17 form button:hover {
+    background-color: pink;
+    transition: ease 0.5s;
+    transform: translateX(20px);
+}
+
+.footer {
+    background-color: green;
+    padding: 1.5rem;
+    text-transform: capitalize;
+    color: white;
+    text-align: center;
+}
+     
+
+
+ 

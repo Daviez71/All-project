@@ -1,0 +1,27 @@
+step 1:
+    go to terminal and run cmd>>>
+
+step 2:
+    run: npm init --yes 
+
+step 3:
+    npm install tailwindcss @tailwindcss/cli
+
+step 4: 
+    create src and public folder in your root directory
+
+step 5:
+    create input.css in your src folder
+
+step 6:
+    add @import "tailwindcss"; to your input.css file 
+
+step 7: 
+    in your package.json file change test: to build and add 
+    npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch as command to build 
+
+step 8:
+    create a file and link to your output.css file
+
+step 9:
+    run: npm run build in your terminal...

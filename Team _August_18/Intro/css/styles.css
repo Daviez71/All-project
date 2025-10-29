@@ -1,0 +1,20 @@
+/*tag name to style*/
+/* class attribute name to styles*/
+/* id attribute nme to style*/
+
+
+/* using tag name */
+h1 {
+    background-color: black;
+    color: white;
+}
+
+.ayobami {
+    background-color: red;
+    color: yellow;
+}
+
+#fuad {
+    background-color: blue;
+    color: green;
+}

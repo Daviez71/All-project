@@ -1,0 +1,70 @@
+ * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+
+ /*note:when using display properties you appply them on the parent element especially for flex and grid
+
+ note: the default direction of flex is row(horizontally)while for grid is column(vertically) */
+
+
+ .parent {
+    display: flex;
+    justify-content: center;/*main axis . horizontal */
+    align-items: center; /* cross axis. vertical */
+    gap: 1rem;
+    flex-wrap: wrap;
+    width: 100%;
+ }
+
+ .parent .child {
+    background-color: rgba(128, 0, 128, 0.67);
+    color: #fff;
+    padding: 1rem;
+    flex-basis: 20%;
+    flex-grow: 1;
+    flex-shrink: 1;
+    /*margin-bottom: 1rem;*/
+
+ }
+
+ /*extra large*/
+ @media(max-width: 1400px){
+    .parent{
+        background-color: red;
+    }
+ }
+ /* large */
+ @media(max-width: 1200px) {
+    .parent{
+        background-color: orange;
+    }
+ }
+
+/*medium*/
+@media(max-width: 992px) {
+    .parent{
+        background-color: yellow;
+    }
+    .parent .child{
+        flex-basis: 40%;
+    }
+}
+
+/*small*/
+@media(max-width: 757px) {
+    .parent{
+        background-color: green;
+    }
+}
+
+/* extra small */
+@media(max-width: 575px) {
+    .parent {
+        background-color: blue;
+    }
+    .parent .child {
+        flex-basis: 100%;
+    }
+}
